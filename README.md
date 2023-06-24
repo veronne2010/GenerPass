@@ -10,11 +10,11 @@ The author isn't responsability of a corruption or damage to your device.
 - Batch version: for Windows 95 or last versions
 
 # PassGen o Generatore di Password
-PassGen o Password Generator è un semplice progetto per risolvere problemi quotidiani per creare una password per la propria iscrizione a vari siti.
+PassGen o Password Generator è un semplice progetto per risolvere problemi quotidiani, ovvero creare una password per la propria iscrizione ai vari siti.
 Lui prende l'alfabeto, i numeri e i caratteri speciali e genera una combinazione di 12 o più numeri e la salva in una cartella in cui si trova il file.
 Questa cartella si chiama "PASSWORDS" e il nome del file è richiesto in modo che l'utente finale possa inserire il nome del sito o un nome in codice per ricordare su quale account si trova.
 # Raccomandazioni e responsabilità
-L'utente finale utilizza questo programma a suo rischio e pericolo; questo programma shell è nella versione alpha.
+L'utente finale utilizza questo programma a suo rischio e pericolo; questo programma shell è nella versione.
 L'autore non è responsabile di un danneggiamento o corruzione del tuo dispositivo.
 # Versioni
 - Versione Bash: per sistemi operativi basati su Unix o Linux (MacOS o qualsiasi distribuzione Linux)
