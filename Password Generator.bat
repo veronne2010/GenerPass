@@ -24,7 +24,7 @@ for /L %%i in (1,1,12) do (
   )
 )
 
-if not exist "C:\users\nicol\Desktop\PASSWORDS\" mkdir "C:\users\nicol\Desktop\PASSWORDS\"
+if not exist "PASSWORDS" mkdir "PASSWORDS"
 set /p file_name=Inserisci il nome del file: 
 echo !password! > "C:\users\nicol\Desktop\PASSWORDS\%file_name%.txt"
 
