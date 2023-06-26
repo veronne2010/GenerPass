@@ -26,6 +26,6 @@ for /L %%i in (1,1,12) do (
 
 if not exist "PASSWORDS" mkdir "PASSWORDS"
 set /p file_name=Inserisci il nome del file: 
-echo !password! > "\%file_name%.txt"
+echo !password! > "./PASSWORDS/%file_name%.txt"
 
 endlocal
