@@ -10,7 +10,7 @@ The author isn't responsability of a corruption or damage to your device.
 
 # GenerPass o Generatore di Password
 GenerPass o Generatore di Password è un semplice progetto per risolvere problemi quotidiani, ovvero creare una password per la propria iscrizione ai vari siti.
-Lui prende l'alfabeto, i numeri e i caratteri speciali e genera una combinazione di 12 o più numeri e la salva in una cartella in cui si trova il file.
+Lui prende l'alfabeto, i numeri e i caratteri speciali e genera una combinazione di 12 o più numeri e la salva in una cartella dove esso si trova il file.
 Questa cartella si chiama "PASSWORDS" e il nome del file è richiesto in modo che l'utente finale possa inserire il nome del sito o un nome in codice per ricordare su quale account si trova.
 ## Raccomandazioni e responsabilità
 L'utente finale utilizza questo programma a suo rischio e pericolo; questo programma shell è nella versione.
