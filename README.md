@@ -7,6 +7,8 @@ The end user use this program at its peril and peril; this shell program is in a
 The author isn't responsability of a corruption or damage to your device. 
 ## Versions
 - Batch version: for Windows 95 or last versions
+### Downloads
+![Download for Windows](https://ibb.co/0MMtz19)
 
 # GenerPass o Generatore di Password
 GenerPass o Generatore di Password è un semplice progetto per risolvere problemi quotidiani, ovvero creare una password per la propria iscrizione ai vari siti.
@@ -17,3 +19,4 @@ L'utente finale utilizza questo programma a suo rischio e pericolo; questo progr
 L'autore non è responsabile di un danneggiamento o corruzione del tuo dispositivo.
 ## Versioni
 - Versione batch: per Windows 95 o ultime versioni
+### Download
